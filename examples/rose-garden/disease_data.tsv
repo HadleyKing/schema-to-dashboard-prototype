@@ -1,0 +1,5 @@
+identifier	rose_identifier	observation_date	disease_name	amendment_identifiers	treatment_description	resolved_date	state	severity
+DIS-001	2	2026-06-05	spider mites	AMD-001|AMD-004	Two insecticidal-soap applications one week apart.	2026-06-22	resolved	moderate
+DIS-002	6	2026-08-20	black spot	AMD-003|AMD-005|AMD-006	Removed affected foliage and began a fungicide program.		active	high
+DIS-003	3	2026-09-02	powdery mildew		Monitoring mild symptoms before selecting treatment.		suspected	low
+DIS-004	4	2026-09-05	black spot		Routine inspection found no signs of black spot.		not_observed	unknown

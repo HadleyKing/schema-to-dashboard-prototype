@@ -1,0 +1,10 @@
+required	column	data_type	references	description	example_value	enumerations	multi_value_delimiter	required_when	notes
+yes	identifier	string		Unique identifier for the disease observation.	DIS-001				
+yes	rose_identifier	string	rose.identifier	Identifier of the rose being observed.	2				
+yes	observation_date	date		Date when the disease state was observed.	2026-06-05				
+yes	disease_name	string		Disease or condition being observed.	spider mites				A controlled vocabulary may be introduced later.
+	amendment_identifiers	string	amendment.identifier	Actions associated with treatment or follow-up.	AMD-001|AMD-004		|		Each amendment must reference the same rose.
+	treatment_description	string		Summary of the treatment approach.	Two insecticidal-soap applications one week apart.				
+	resolved_date	date		Date when the disease state became resolved.	2026-06-22			state|equals|resolved	Must be blank unless state is resolved.
+yes	state	enumeration		Current disease state.	resolved	suspected, active, resolved, not_observed, unknown			
+	severity	enumeration		Observed severity.	moderate	low, moderate, high, unknown			Use unknown when state is not_observed.

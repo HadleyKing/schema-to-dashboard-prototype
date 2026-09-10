@@ -1,0 +1,8 @@
+required	column	data_type	references	description	example_value	enumerations	multi_value_delimiter	required_when	notes
+yes	identifier	string		Unique identifier for the planned or completed action.	AMD-001				
+yes	rose_identifier	string	rose.identifier	Identifier of the rose receiving the action.	2				
+yes	due_date	date		Date when the action is planned or due.	2026-06-08				
+	completed_date	date		Date when the action was completed.	2026-06-08			completed|equals|true	Must be blank while completed is false.
+yes	action	enumeration		Type of action planned or performed.	pest control	pest control, additional fertilizer, pruning, fungicide application			
+yes	completed	boolean		Whether the action has been completed.	true				
+	outcome	string		Observed result after a completed action.	Mite activity decreased after treatment.				

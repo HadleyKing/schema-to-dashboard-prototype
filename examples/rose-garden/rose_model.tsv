@@ -1,0 +1,15 @@
+required	column	data_type	references	description	example_value	enumerations	multi_value_delimiter	required_when	notes
+yes	identifier	string		Unique identifier for the rose plant.	1				
+yes	variety	string		Registered or commonly used variety name.	Pink Drift				
+yes	breeder	enumeration		Breeder or nursery associated with the variety.	Meilland	David Austin, Heirloom, Meilland			
+yes	breeder_code	string		Breeder-assigned code for the variety.	Meijocos				
+yes	planting_season	enumeration		Season when the rose was planted.	spring	spring, summer, fall			
+yes	planting_year	integer		Four-digit year when the rose was planted.	2023				
+	color	string		Plain-language description of the bloom color.	deep pink				
+	fragrance	enumeration		Fragrance strength on a three-point scale.	*	*, **, ***			One star is least fragrant; three stars is most fragrant.
+	us_intro	integer		Four-digit year when the variety was introduced in the United States.	2006				
+	location	string		Garden area where the rose is planted.	front				
+	bloom_type	enumeration		General shape of the bloom.	single	rosette, full, cupped, single			
+	plant_type	enumeration		Expected growth habit.	groundcover	shrub, climber, groundcover			
+	image	string		URI or relative path for an image of the plant or bloom.	images/pink-drift.jpg				May be empty when no image is available.
+	ARS_rating	float		American Rose Society garden-rose rating from 0.0 to 10.0.	7.8				

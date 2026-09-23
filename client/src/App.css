@@ -1,0 +1,111 @@
+.garden-shell {
+  min-height: 100vh;
+  padding: 48px clamp(20px, 5vw, 80px) 72px;
+  background:
+    linear-gradient(rgb(247 245 237 / 92%), rgb(247 245 237 / 98%)),
+    radial-gradient(circle at 85% 10%, #d7dfc7, transparent 38%);
+}
+
+.garden-header {
+  display: flex;
+  max-width: 1440px;
+  margin: 0 auto 28px;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.garden-header h1.ant-typography {
+  margin: 5px 0 8px;
+  color: #243428;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(38px, 6vw, 68px);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+}
+
+.garden-header p.ant-typography {
+  max-width: 650px;
+  color: #59665b;
+  font-size: 16px;
+}
+
+.garden-kicker {
+  color: #7c3f46;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.source-tag {
+  margin-top: 12px;
+  padding: 5px 10px;
+  border-color: #aebaa8;
+  background: #eef1e9;
+  color: #405044;
+}
+
+.stat-grid {
+  display: grid;
+  max-width: 1440px;
+  margin: 0 auto 18px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.stat-grid .ant-card,
+.records-card {
+  border: 1px solid #d9d9cd;
+  background: rgb(255 255 251 / 86%);
+  box-shadow: none;
+}
+
+.stat-grid .ant-statistic-content {
+  color: #344c39;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.records-card {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.filters {
+  width: 100%;
+  margin-bottom: 10px;
+  justify-content: space-between;
+}
+
+.filters .ant-input-group-wrapper {
+  width: min(100%, 360px);
+}
+
+.filters .ant-select {
+  width: 170px;
+}
+
+.ant-table-wrapper .ant-table-thead > tr > th {
+  color: #617064;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 800px) {
+  .garden-shell {
+    padding: 28px 16px 48px;
+  }
+
+  .garden-header {
+    display: block;
+  }
+
+  .stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .source-tag {
+    margin: 0 0 4px;
+  }
+}

@@ -1,1 +1,10 @@
 **.DS_Store**
+
+# Client Items
+client/.env
+client/node_modules
+
+# Server items
+server/.secretes
+server/staticfiles
+server/env

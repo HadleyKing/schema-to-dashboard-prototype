@@ -1,0 +1,263 @@
+[
+  {
+    "model": "garden.rose",
+    "pk": "1",
+    "fields": {
+      "variety": "Emily Bronte",
+      "breeder": "David Austin",
+      "breeder_code": "Ausearnshaw",
+      "planting_season": "spring",
+      "planting_year": 2023,
+      "color": "pale pink",
+      "fragrance": "***",
+      "us_intro": 2019,
+      "location": "back",
+      "bloom_type": "rosette",
+      "plant_type": "shrub",
+      "image": "",
+      "ars_rating": 8.1
+    }
+  },
+  {
+    "model": "garden.rose",
+    "pk": "2",
+    "fields": {
+      "variety": "Lady of Shalott",
+      "breeder": "David Austin",
+      "breeder_code": "Ausnyson",
+      "planting_season": "spring",
+      "planting_year": 2023,
+      "color": "apricot",
+      "fragrance": "**",
+      "us_intro": 2010,
+      "location": "back",
+      "bloom_type": "full",
+      "plant_type": "climber",
+      "image": "",
+      "ars_rating": 7.9
+    }
+  },
+  {
+    "model": "garden.rose",
+    "pk": "3",
+    "fields": {
+      "variety": "Charles Darwin",
+      "breeder": "David Austin",
+      "breeder_code": "Auspeet",
+      "planting_season": "spring",
+      "planting_year": 2023,
+      "color": "yellow",
+      "fragrance": "***",
+      "us_intro": 2002,
+      "location": "back",
+      "bloom_type": "cupped",
+      "plant_type": "shrub",
+      "image": "",
+      "ars_rating": 7.3
+    }
+  },
+  {
+    "model": "garden.rose",
+    "pk": "4",
+    "fields": {
+      "variety": "Golden Celebration",
+      "breeder": "David Austin",
+      "breeder_code": "Ausgold",
+      "planting_season": "spring",
+      "planting_year": 2023,
+      "color": "deep yellow",
+      "fragrance": "***",
+      "us_intro": 1993,
+      "location": "front",
+      "bloom_type": "full",
+      "plant_type": "shrub",
+      "image": "",
+      "ars_rating": 8.1
+    }
+  },
+  {
+    "model": "garden.rose",
+    "pk": "5",
+    "fields": {
+      "variety": "The Impressionist",
+      "breeder": "Heirloom",
+      "breeder_code": "CLEpainter",
+      "planting_season": "spring",
+      "planting_year": 2023,
+      "color": "apricot",
+      "fragrance": "**",
+      "us_intro": 2000,
+      "location": "back",
+      "bloom_type": "full",
+      "plant_type": "climber",
+      "image": "",
+      "ars_rating": 8.1
+    }
+  },
+  {
+    "model": "garden.rose",
+    "pk": "6",
+    "fields": {
+      "variety": "Pink Drift",
+      "breeder": "Meilland",
+      "breeder_code": "Meijocos",
+      "planting_season": "spring",
+      "planting_year": 2023,
+      "color": "deep pink",
+      "fragrance": "*",
+      "us_intro": 2006,
+      "location": "front",
+      "bloom_type": "single",
+      "plant_type": "groundcover",
+      "image": "",
+      "ars_rating": 7.8
+    }
+  },
+  {
+    "model": "garden.amendment",
+    "pk": "AMD-001",
+    "fields": {
+      "rose": "2",
+      "due_date": "2026-06-08",
+      "completed_date": "2026-06-08",
+      "action": "pest control",
+      "completed": true,
+      "outcome": "Applied insecticidal soap; mite activity decreased."
+    }
+  },
+  {
+    "model": "garden.amendment",
+    "pk": "AMD-002",
+    "fields": {
+      "rose": "4",
+      "due_date": "2026-09-21",
+      "completed_date": null,
+      "action": "additional fertilizer",
+      "completed": false,
+      "outcome": ""
+    }
+  },
+  {
+    "model": "garden.amendment",
+    "pk": "AMD-003",
+    "fields": {
+      "rose": "6",
+      "due_date": "2026-08-24",
+      "completed_date": "2026-08-24",
+      "action": "pruning",
+      "completed": true,
+      "outcome": "Removed spotted leaves and disposed of affected material."
+    }
+  },
+  {
+    "model": "garden.amendment",
+    "pk": "AMD-004",
+    "fields": {
+      "rose": "2",
+      "due_date": "2026-06-15",
+      "completed_date": "2026-06-15",
+      "action": "pest control",
+      "completed": true,
+      "outcome": "Repeated treatment; no mites were seen at follow-up."
+    }
+  },
+  {
+    "model": "garden.amendment",
+    "pk": "AMD-005",
+    "fields": {
+      "rose": "6",
+      "due_date": "2026-08-25",
+      "completed_date": "2026-08-25",
+      "action": "fungicide application",
+      "completed": true,
+      "outcome": "Applied copper fungicide after pruning."
+    }
+  },
+  {
+    "model": "garden.amendment",
+    "pk": "AMD-006",
+    "fields": {
+      "rose": "6",
+      "due_date": "2026-09-08",
+      "completed_date": null,
+      "action": "fungicide application",
+      "completed": false,
+      "outcome": ""
+    }
+  },
+  {
+    "model": "garden.amendment",
+    "pk": "AMD-007",
+    "fields": {
+      "rose": "1",
+      "due_date": "2026-03-15",
+      "completed_date": "2026-03-15",
+      "action": "additional fertilizer",
+      "completed": true,
+      "outcome": "New growth appeared evenly across the plant."
+    }
+  },
+  {
+    "model": "garden.disease",
+    "pk": "DIS-001",
+    "fields": {
+      "rose": "2",
+      "observation_date": "2026-06-05",
+      "disease_name": "spider mites",
+      "treatment_description": "Two insecticidal-soap applications one week apart.",
+      "resolved_date": "2026-06-22",
+      "state": "resolved",
+      "severity": "moderate",
+      "amendments": [
+        "AMD-001",
+        "AMD-004"
+      ]
+    }
+  },
+  {
+    "model": "garden.disease",
+    "pk": "DIS-002",
+    "fields": {
+      "rose": "6",
+      "observation_date": "2026-08-20",
+      "disease_name": "black spot",
+      "treatment_description": "Removed affected foliage and began a fungicide program.",
+      "resolved_date": null,
+      "state": "active",
+      "severity": "high",
+      "amendments": [
+        "AMD-003",
+        "AMD-005",
+        "AMD-006"
+      ]
+    }
+  },
+  {
+    "model": "garden.disease",
+    "pk": "DIS-003",
+    "fields": {
+      "rose": "3",
+      "observation_date": "2026-09-02",
+      "disease_name": "powdery mildew",
+      "treatment_description": "Monitoring mild symptoms before selecting treatment.",
+      "resolved_date": null,
+      "state": "suspected",
+      "severity": "low",
+      "amendments": []
+    }
+  },
+  {
+    "model": "garden.disease",
+    "pk": "DIS-004",
+    "fields": {
+      "rose": "4",
+      "observation_date": "2026-09-05",
+      "disease_name": "black spot",
+      "treatment_description": "Routine inspection found no signs of black spot.",
+      "resolved_date": null,
+      "state": "not_observed",
+      "severity": "unknown",
+      "amendments": []
+    }
+  }
+]
